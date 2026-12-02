@@ -23,7 +23,7 @@ Facilitar la comprensión de tareas escolares, identificando objetivos, requisit
 **Carrera:** Ingeniería en Sistemas Computacionales
 
 ### 📌 Estado del proyecto
-Proyecto académico en desarrollo. Este repositorio contiene los archivos y avances correspondientes a ClariCopilot.
+Proyecto académico. Este repositorio contiene los archivos y avances correspondientes a ClariCopilot.
 
 ---
 *ClariCopilot | Proyecto de Ingeniería en Sistemas Computacionales*
